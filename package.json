@@ -1,0 +1,16 @@
+{
+  "name": "amazon-product-scraper",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "build": "pnpm --dir extension build",
+    "typecheck": "pnpm --dir extension typecheck",
+    "test:extension": "pnpm --dir extension test",
+    "package:extension": "pnpm --dir extension package",
+    "format": "pnpm --dir extension format"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: amazon-product-research-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    disk:
+      name: chroma-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: CHROMA_PATH
+        value: /app/data/chroma
+      - key: API_KEY
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-2
+      - key: EMBEDDING_MODE
+        value: gemini
+      - key: ALLOWED_ORIGINS
+        sync: false

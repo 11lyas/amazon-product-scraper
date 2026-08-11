@@ -1,0 +1,28 @@
+{
+  "name": "amazon-product-scraper-extension",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write src tests scripts static package.json tsconfig.json",
+    "format:check": "prettier --check src tests scripts static package.json tsconfig.json",
+    "package": "node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@types/archiver": "^7.0.0",
+    "@types/chrome": "^0.1.4",
+    "@types/jsdom": "^21.1.7",
+    "archiver": "^7.0.1",
+    "esbuild": "^0.28.2",
+    "jsdom": "^27.0.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
